@@ -1,0 +1,10 @@
+{
+  "plugin": {
+	"name": "agentbridge",
+	"description": "JSON debugger bridge for external agents",
+	"version": "0.1.0",
+	"author": "ajxs",
+	"type": "plugin",
+	"start": "false"
+  }
+}
